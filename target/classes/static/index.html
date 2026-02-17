@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>LinkCleaner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🔗 LinkCleaner</h1>
+
+        <input type="text" id="urlInput" placeholder="Paste YouTube or Reddit link here..." />
+
+        <div class="buttons">
+            <button onclick="cleanYoutube()">Clean YouTube</button>
+            <button onclick="cleanReddit()">Clean Reddit</button>
+        </div>
+
+        <div class="result">
+            <h3>Cleaned Link:</h3>
+            <p id="output"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
