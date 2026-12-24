@@ -4,7 +4,6 @@ import java.net.URI;
 import java.net.http.HttpClient;
 import java.net.http.HttpRequest;
 import java.net.http.HttpResponse;
-// import java.io.IOException;
 import java.time.Duration;
 
 public class LinkCleaner
@@ -25,6 +24,10 @@ public class LinkCleaner
             } else {
                 cleaned = original; // No query parameter, return the full URL
             }
+        }
+        else
+        {
+            return "Invalid YouTube URL";
         }
         
         return cleaned;
@@ -69,6 +72,10 @@ public class LinkCleaner
             } else {
                 cleaned = extendedUrl;
             }
+        }
+        else
+        {
+            return "Invalid Reddit URL";
         }
         return cleaned;    
     }

@@ -7,8 +7,5 @@ WORKDIR /app
 # Copy built jar
 COPY target/linkcleaner-1.0.jar app.jar
 
-# Expose port
-EXPOSE 8080
-
 # Run application
 ENTRYPOINT ["java", "-jar", "app.jar"]

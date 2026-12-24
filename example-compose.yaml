@@ -1,0 +1,11 @@
+services:
+  linkcleaner:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: linkcleaner-test
+    ports:
+      - "18473:18473"
+    environment:
+      SERVER_PORT: 18473
+    restart: unless-stopped
